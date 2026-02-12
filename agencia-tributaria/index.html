@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>O Cofre Tributário — Desbloqueie seu acesso</title>
+  <meta name="description" content="Guia gratuito para empresários: mapa da mina tributária, escudo fiscal e alavancas de crescimento.">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="container">
+    <span class="badge">Acesso Exclusivo para Empresários</span>
+  </div>
+</header>
+
+<main class="container hero">
+  <section class="hero-copy">
+    <h1>O Dinheiro que Você <span class="highlight">NÃO VÊ</span>,<br>mas que já é seu</h1>
+    <p class="subtitle">
+      Existe uma porta nos fundos do sistema tributário. A maioria a ignora.
+      Os mais espertos pegam a chave. Nós vamos te entregar essa chave, de graça.
+    </p>
+
+    <div class="features">
+      <h2>Dentro do Guia <span class="book">“O Cofre Tributário”</span>:</h2>
+      <ul class="feature-list">
+        <li>
+          <div class="check">✓</div>
+          <div>
+            <h3>Mapa da Mina</h3>
+            <p>O passo a passo para identificar impostos pagos a mais e como solicitar a restituição.
+               É o seu dinheiro, parado, esperando por você.</p>
+          </div>
+        </li>
+        <li>
+          <div class="check">✓</div>
+          <div>
+            <h3>O Escudo Fiscal</h3>
+            <p>Aprenda a blindar sua empresa legalmente, escolhendo o regime tributário que funciona como um escudo, não como uma âncora.</p>
+          </div>
+        </li>
+        <li>
+          <div class="check">✓</div>
+          <div>
+            <h3>Alavancas de Crescimento</h3>
+            <p>Descubra incentivos fiscais pouco conhecidos. Use o “dinheiro do governo” para acelerar seu crescimento.</p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <aside class="card">
+    <h2>Desbloqueie seu Acesso</h2>
+    <p class="card-sub">Insira seus dados para receber a chave do guia gratuito.</p>
+    <form id="leadForm" action="submit.php" method="POST" novalidate>
+      <input type="hidden" name="csrf_token" id="csrf_token">
+      <input type="hidden" name="utm_source" id="utm_source">
+      <input type="hidden" name="utm_medium" id="utm_medium">
+      <input type="hidden" name="utm_campaign" id="utm_campaign">
+      <input type="text" name="website" id="website" autocomplete="off" class="hp" tabindex="-1" aria-hidden="true">
+      
+      <label for="email">Seu melhor e-mail</label>
+      <input type="email" name="email" id="email" required placeholder="voce@empresa.com.br">
+      
+      <label for="whatsapp">WhatsApp (opcional)</label>
+      <input type="tel" name="whatsapp" id="whatsapp" placeholder="(00) 90000-0000">
+      
+      <label for="empresa">Empresa (opcional)</label>
+      <input type="text" name="empresa" id="empresa" placeholder="Nome da empresa">
+      
+      <label for="cnpj">CNPJ (opcional)</label>
+      <input type="text" name="cnpj" id="cnpj" placeholder="00.000.000/0001-00">
+      
+      <label class="consent">
+        <input type="checkbox" name="consent" required>
+        Concordo em receber o guia e comunicações relacionadas. <a href="privacidade.html" target="_blank" rel="noopener">Política de Privacidade</a>.
+      </label>
+      
+      <button type="submit" class="cta">DESTRANCAR MEU GUIA!</button>
+      <p class="safe-note">Nunca pediremos senha. Seus dados são pessoais e intransferíveis.</p>
+      <div id="formMsg" role="alert" class="form-msg" aria-live="polite"></div>
+    </form>
+  </aside>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <small>© <span id="y"></span> O Cofre Tributário • Conteúdo educacional. Não constitui aconselhamento jurídico-fiscal.</small>
+  </div>
+</footer>
+
+<script src="assets/main.js"></script>
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
